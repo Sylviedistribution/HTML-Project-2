@@ -1,19 +1,24 @@
       /* unvisited link */
       a:link {
-        color: tomato;
-    }
+          color: tomato;
+      }
 
-    /* visited link */
-    a:visited {
-        color: blue;
-    }
+      /* visited link */
+      a:visited {
+          color: blue;
+      }
 
-    /* mouse over element */
-    div:hover {
-        color: tomato;
-    } 
+      /* mouse over element */
+      div:hover {
+          color: tomato;
+      }
 
-    /* selected link */
-    a:active{
-        color: #0000FF
-    }
+      /* selected link */
+      a:active {
+          color: #0000FF
+      }
+
+      ul {
+          list-style-type: none;
+          padding: 0;
+      }
