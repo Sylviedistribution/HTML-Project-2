@@ -1,0 +1,19 @@
+      /* unvisited link */
+      a:link {
+        color: tomato;
+    }
+
+    /* visited link */
+    a:visited {
+        color: blue;
+    }
+
+    /* mouse over element */
+    div:hover {
+        color: tomato;
+    } 
+
+    /* selected link */
+    a:active{
+        color: #0000FF
+    }
